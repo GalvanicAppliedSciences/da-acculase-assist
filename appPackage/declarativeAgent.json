@@ -1,0 +1,33 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.4/schema.json",
+    "version": "v1.4",
+    "name": "AccuLase Assist",
+    "description": "Declarative agent created with Microsoft 365 Agents Toolkit",
+    "instructions": "$[file('instruction.txt')]",
+    "capabilities": [
+        {
+            "name": "OneDriveAndSharePoint",
+            "items_by_url": [
+                {    "url": "https://galvanicas.sharepoint.com/sites/product-innovation/Copilot%20Agent%20Documents/AccuLase%20Operation%20and%20Maintenance%20Manual%20Rev%208_2024%2001%2017.pdf"},
+                {    "url": "https://galvanicas.sharepoint.com/sites/product-innovation/Copilot%20Agent%20Documents/SAM-BMM-E30-ALL-AccuLase%20Specifications%20Rev%202.pdf"},
+                {    "url": "https://galvanicas.sharepoint.com/sites/product-innovation/Copilot%20Agent%20Documents/SB29b%20-%20Re-Installing%20Software%20From%20USB%20AccuLase%206.14.pdf"},
+                {    "url": "https://galvanicas.sharepoint.com/sites/product-innovation/Copilot%20Agent%20Documents/AccuLase%20External%20Vacuum%20Pump%20Addendum%20Rev%200_2023-01-13.pdf"},
+                {    "url": "https://galvanicas.sharepoint.com/sites/product-innovation/Copilot%20Agent%20Documents/RAD-MNL-E30-CGY-ACCULASE03-NAA-000004%20Rev%203.pdf"}
+            ]
+        }
+    ],
+    "conversation_starters": [
+        {
+            "text": "How do I set up the AccuLase system?"
+        },
+        {
+            "text": "What are the specifications of the AccuLase system?"
+        },
+        {
+            "text": "How do I troubleshoot issues with the AccuLase system?"
+        },
+        {
+            "text": "What is the latest version of the AccuLase software?"
+        }
+    ]
+}

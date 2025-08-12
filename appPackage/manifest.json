@@ -1,0 +1,39 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.21/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.21",
+    "version": "1.0.0",
+    "id": "${{TEAMS_APP_ID}}",
+    "developer": {
+        "name": "Galvanic Applied Sciences",
+        "websiteUrl": "https://www.galvanic.com",
+        "privacyUrl": "https://www.galvanic.com/privacy",
+        "termsOfUseUrl": "https://www.galvanic.com"
+    },
+    "icons": {
+        "color": "color.png",
+        "outline": "outline.png"
+    },
+    "name": {
+        "short": "AccuLase Assist",
+        "full": "AccuLase-GPA Support Assistant"
+    },
+    "description": {
+        "short": "AI Support for AccuLase — setup, use, specs, and troubleshooting.",
+        "full": "Full description for da-acculase-assist"
+    },
+    "accentColor": "#FFFFFF",
+    "composeExtensions": [],
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "copilotAgents": {
+        "declarativeAgents": [            
+            {
+                "id": "dAgentAccuLase",
+                "file": "declarativeAgent.json"
+            }
+        ]
+    },
+    "validDomains": []
+}
